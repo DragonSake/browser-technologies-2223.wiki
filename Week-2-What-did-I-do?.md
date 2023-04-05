@@ -102,3 +102,162 @@ https://html5-tutorial.net/form-validation/validating-email/
   <script src="./scripts/js.js"></script>
 </body>
 ```
+
+***
+
+# Thursday 30 March 2023
+
+### Valid and invalid
+
+```CSS
+input[type=text]:valid {
+    border-bottom: 3px solid rgb(75, 255, 175);
+  }
+  
+input[type=text]:invalid {
+    border-bottom: 3px solid red;
+  }
+
+input[type=text]:placeholder-shown:invalid {
+    border-bottom: 3px solid black;
+  }
+```
+
+### Dark-mode
+
+```CSS
+@media (prefers-color-scheme: dark) {
+    body{
+        background: rgb(37, 37, 37);
+    }
+
+    main {
+        background-color: rgb(53, 53, 53);
+    }
+
+    h1{
+        color: white;
+    }
+
+    legend{
+        color: white;
+    }
+
+    input{
+        color: white;
+        background-color: rgb(53, 53, 53);
+    }
+
+    input[type=text]:valid{
+        color: white;
+        background-color: rgb(53, 53, 53);
+    }
+
+    a{
+        background: rgb(37, 37, 37);
+    }
+
+    a:hover{
+        background: rgb(30, 30, 30);
+    }
+
+    input[type=submit]{
+        background: rgb(37, 37, 37);
+    }
+
+    input[type=submit]:hover{
+        background: rgb(30, 30, 30);
+    }
+}
+```
+
+### Forms on different pages
+
+```JS
+form{
+    display: none;
+}
+
+#personal:invalid a{
+    background-color: grey;
+    pointer-events: none;
+    opacity: 30%;
+}
+
+form:first-of-type{
+    margin-top: 5em;
+}
+
+fieldset{
+    margin: 5em;
+}
+
+form#personal:target {
+    display: block;
+}
+
+form#wafs:target{
+    display: block;
+}
+
+form#cssttr:target{
+    display: block;
+}
+
+form#pwa:target{
+    display: block;
+}
+form#bt:target{
+    display: block;
+}
+
+form#rtw:target{
+    display: block;
+}
+
+form#hcd:target{
+    display: block;
+}
+```
+
+### Save data
+
+```JS
+
+if (window.localStorage) {
+
+	// This is only all of the input submits in the individual forms, because the final one is a button
+	const allSubmitInputs = document.querySelectorAll('input[type="submit"]');
+
+	allSubmitInputs.forEach(elem => {
+		elem.classList.add("invisible");
+	});
+
+	var formData = {
+		forms: {}
+	}
+
+function putFormInputValuesBackFromLocalStorage() {
+		// Take all forms from document
+		// Check if the form's data is stored in localStorage already
+		// If it is, put it back
+		allForms.forEach(elem => {
+			const formID = elem.getAttribute('id');
+			if (window.localStorage.getItem(formID)) {
+				/*
+				The same format as a singular "form" element from formData above.
+				*/
+				const localStorageData = JSON.parse(window.localStorage.getItem(formID));
+				// const elements = Array.form(document.querySelectorAll(`#${formID} input:not([type="submit"]), #${formID} select`));
+				// elements.forEach(elem2 => {
+				// 	if(elem2.)
+				// })
+				Object.keys(localStorageData).forEach(key => {
+					// inputElement is the actual input/select element that "key" is the name of.
+					const inputElement = document.querySelector(`#${formID} input[name="${key}"], #${formID} select[name="${key}"]`);
+
+					inputElement.value = localStorageData[key];
+				})
+				
+			}
+```
