@@ -9,15 +9,12 @@
             <legend>Personal information 1/7</legend>
             <ul>
               <li>
-                <!-- <label for="name">Name:</label> -->
                 <input type="text" id="name" name="name" placeholder="Name*" required>
               </li>
               <li> 
-                <!-- <label for="studentnumber">Studentnumber:</label> -->
                 <input type="text" id="studentnumber" name="studentnumber" placeholder="Studentnumber*" pattern="500[0-9]{6}" required>
               </li>
               <li> 
-                <!-- <label for="email">Email:</label> -->
                 <input type="email" id="email" name="email" placeholder="Email*" pattern="[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$" required>
               </li>
             </ul>
