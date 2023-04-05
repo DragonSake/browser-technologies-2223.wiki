@@ -1,5 +1,13 @@
 # Wednesday 29 March 2023
 
+### Form
+
+https://www.w3schools.com/html/html_forms.asp
+
+### Email validation
+
+https://html5-tutorial.net/form-validation/validating-email/
+
 ```HTML
 <body>
     <main>
