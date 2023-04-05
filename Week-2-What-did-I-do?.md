@@ -4,17 +4,19 @@
 
 https://www.w3schools.com/html/html_forms.asp
 
+```HTML
+<input type="checkbox" id="Peter" name="Peter" value="Peter">
+<label for="Peter">Peter Paul Koch</label>
+
+<input type="checkbox" id="Vasilis" name="Vasilis" value="Vasilis">
+<label for="Vasilis">Vasilis van Gemert</label>
+```
+
 ### Email validation
 
 https://html5-tutorial.net/form-validation/validating-email/
 
 ```HTML
-<body>
-    <main>
-      <form>
-        <h1>Enquête Minor Web Design & Development</h1>
-          <fieldset>
-            <legend>Personal information 1/7</legend>
             <ul>
               <li>
                 <input type="text" id="name" name="name" placeholder="Name*" required>
@@ -26,66 +28,11 @@ https://html5-tutorial.net/form-validation/validating-email/
                 <input type="email" id="email" name="email" placeholder="Email*" pattern="[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$" required>
               </li>
             </ul>
-          </fieldset>
-
-          <div>
-            <a href="#wafs">Volgende</a>
-          </div>
-
-          <fieldset>
-            <legend>Web App from Scratch 2/7</legend>
-            <p>Welke docenten had je voor dit vak?</p>
-            <ul>
-              <li>
-                <input type="checkbox" id="Declan" name="Declan" value="Declan">
-                <label for="Declan">Declan Rek</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Guido" name="Guido" value="Guido">
-                <label for="Guido">Guido Bouwman</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Janno" name="Janno" value="Janno">
-                <label for="Janno">Janno Kapritsias</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Joost" name="Joost" value="Joost">
-                <label for="Joost">Joost Faber</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Justus" name="Justus" value="Justus">
-                <label for="Justus">Justus Sturkenboom</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Koop" name="Koop" value="Koop">
-                <label for="Koop">Koop Reynders</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Peter" name="Peter" value="Peter">
-                <label for="Peter">Peter Paul Koch</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Robert" name="Robert" value="Robert">
-                <label for="Robert">Robert Spier</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Sanne" name="Sanne" value="Sanne">
-                <label for="Sanne">Sanne t Hooft</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Suus" name="Suus" value="Suus">
-                <label for="Suus">Suus ten Voorde</label>
-              </li>
-              <li> 
-                <input type="checkbox" id="Vasilis" name="Vasilis" value="Vasilis">
-                <label for="Vasilis">Vasilis van Gemert</label>
-              </li>
-            </ul>
 
             <p>In welke week had je dit vak?</p>
             <input type="text" id="week" name="week" value="Week 1 t/m week 3">
             <p>Hoe moeilijk vond je de lesstof van dit vak? (1 = makkelijk 10 = moeilijk)</p>
-            <label for="cijfer" pattern="[0-9]">Cijfer</label>
+            <label for="cijfer">Cijfer</label>
             <input type="number" id="cijfer" name="cijfer">
             <p>Hoe moeilijk vond je de uitleg van dit vak? (1 = makkelijk 10 = moeilijk)</p>
             <label for="cijfer">Cijfer</label>
@@ -124,6 +71,10 @@ input[type=text]:placeholder-shown:invalid {
 ```
 
 ### Dark-mode
+
+https://web.dev/color-scheme/
+
+https://stackoverflow.com/questions/72922557/light-dark-mode-in-html-without-css-only-html
 
 ```CSS
 @media (prefers-color-scheme: dark) {
