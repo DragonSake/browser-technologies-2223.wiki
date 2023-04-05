@@ -12,6 +12,8 @@ https://www.w3schools.com/html/html_forms.asp
 <label for="Vasilis">Vasilis van Gemert</label>
 ```
 
+***
+
 ### Email validation
 
 https://html5-tutorial.net/form-validation/validating-email/
@@ -68,6 +70,8 @@ input[type=text]:placeholder-shown:invalid {
   }
 ```
 
+***
+
 ### Dark-mode
 
 https://web.dev/color-scheme/
@@ -120,6 +124,8 @@ https://stackoverflow.com/questions/72922557/light-dark-mode-in-html-without-css
 }
 ```
 
+***
+
 ### Forms on different pages
 
 ```CSS
@@ -168,6 +174,7 @@ form#hcd:target{
     display: block;
 }
 ```
+***
 
 ### Save data
 
