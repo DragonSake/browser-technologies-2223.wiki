@@ -46,7 +46,6 @@ https://html5-tutorial.net/form-validation/validating-email/
     </main>  
 
   <script src="./scripts/js.js"></script>
-</body>
 ```
 
 ***
