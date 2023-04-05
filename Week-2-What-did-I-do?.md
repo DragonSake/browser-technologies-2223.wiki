@@ -17,32 +17,31 @@ https://www.w3schools.com/html/html_forms.asp
 https://html5-tutorial.net/form-validation/validating-email/
 
 ```HTML
-            <ul>
-              <li>
-                <input type="text" id="name" name="name" placeholder="Name*" required>
-              </li>
-              <li> 
-                <input type="text" id="studentnumber" name="studentnumber" placeholder="Studentnumber*" pattern="500[0-9]{6}" required>
-              </li>
-              <li> 
-                <input type="email" id="email" name="email" placeholder="Email*" pattern="[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$" required>
-              </li>
-            </ul>
+<ul>
+ <li>
+  <input type="text" id="name" name="name" placeholder="Name*" required>
+ </li>
+  <li> 
+   <input type="text" id="studentnumber" name="studentnumber" placeholder="Studentnumber*" pattern="500[0-9]{6}" required>
+  </li>
+  <li> 
+    <input type="email" id="email" name="email" placeholder="Email*" pattern="[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$" required>
+  </li>
+</ul>
 
-            <p>In welke week had je dit vak?</p>
-            <input type="text" id="week" name="week" value="Week 1 t/m week 3">
-            <p>Hoe moeilijk vond je de lesstof van dit vak? (1 = makkelijk 10 = moeilijk)</p>
-            <label for="cijfer">Cijfer</label>
-            <input type="number" id="cijfer" name="cijfer">
-            <p>Hoe moeilijk vond je de uitleg van dit vak? (1 = makkelijk 10 = moeilijk)</p>
-            <label for="cijfer">Cijfer</label>
-            <input type="number" id="cijfer" name="cijfer">
-            <p>Hoe goed snap je dit vak? (1 = slecht 10 = goed)</p>
-            <label for="cijfer">Cijfer</label>
-            <input type="number" id="cijfer" name="cijfer">
-          </fieldset>
+<p>In welke week had je dit vak?</p>
+<input type="text" id="week" name="week" value="Week 1 t/m week 3">
+<p>Hoe moeilijk vond je de lesstof van dit vak? (1 = makkelijk 10 = moeilijk)</p>
+<label for="cijfer">Cijfer</label>
+<input type="number" id="cijfer" name="cijfer">
+<p>Hoe moeilijk vond je de uitleg van dit vak? (1 = makkelijk 10 = moeilijk)</p>
+<label for="cijfer">Cijfer</label>
+<input type="number" id="cijfer" name="cijfer">
+<p>Hoe goed snap je dit vak? (1 = slecht 10 = goed)</p>
+<label for="cijfer">Cijfer</label>
+<input type="number" id="cijfer" name="cijfer">
 
-          <input type="submit" value="Submit">
+<input type="submit" value="Submit">
        </form>
     </main>  
 
