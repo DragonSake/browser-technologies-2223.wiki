@@ -93,6 +93,4 @@
 
   <script src="./scripts/js.js"></script>
 </body>
-
-</html>
 ```
