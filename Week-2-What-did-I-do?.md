@@ -122,7 +122,7 @@ https://stackoverflow.com/questions/72922557/light-dark-mode-in-html-without-css
 
 ### Forms on different pages
 
-```JS
+```CSS
 form{
     display: none;
 }
