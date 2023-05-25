@@ -61,7 +61,7 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 ### Safari light mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2232e06a-c059-4109-a32f-0eb31521027a" width="260" />
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cc31a5eb-3905-4b24-856f-3cb3115259df" width="260" />'
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cc31a5eb-3905-4b24-856f-3cb3115259df" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d716d8d8-7388-48ea-8669-c312645eeba5" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/6d7e91a4-b71a-4484-b7cc-2c48b8dda0d0" width="260" />
 
