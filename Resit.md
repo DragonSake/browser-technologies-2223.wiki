@@ -154,3 +154,7 @@ fieldset#hcd:target{
     display: block;
 }
 ```
+
+```JS
+const allForms = document.querySelectorAll('fieldset');
+```
