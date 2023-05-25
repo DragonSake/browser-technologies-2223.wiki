@@ -11,6 +11,8 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 * Does it still work without Javascript?
 * Is there a light and dark mode?
 
+***
+
 ### Chrome light mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ecfaf680-472e-4b74-901a-ca707f6fd0be" width="260" />
@@ -100,11 +102,19 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ***
 
-### Android light mode
+### Huawei P30 Lite light mode
+
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ac977950-9768-46c1-afbc-2a78218e9b99" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/9cfec596-3934-4514-8133-6f40fb95a9a2" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f72fd876-af2a-4e5b-8151-7ee53eb186c7" width="260" />
 
 ***
 
-### Android dark mode
+### Huawei P30 Lite dark mode
+
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ac977950-9768-46c1-afbc-2a78218e9b99" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ac977950-9768-46c1-afbc-2a78218e9b99" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ac977950-9768-46c1-afbc-2a78218e9b99" width="260" />
 
 ***
 
