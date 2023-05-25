@@ -14,20 +14,21 @@ input[type=number]{
 }
 ```
 
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/7ae79f75-9e77-4254-8e44-a1059f4dc64d)
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/7ae79f75-9e77-4254-8e44-a1059f4dc64d" width="500" />
 
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/38020cbd-fb76-4e66-bbf4-38b9ac717ab0)
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/38020cbd-fb76-4e66-bbf4-38b9ac717ab0" width="500" />
 
 ### After
+
 ```CSS
 input[type=number]{
     font-size: 1.5em;
 }
 ```
 
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ff3861ff-5915-443b-b50a-1c07b88da9a7)
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ff3861ff-5915-443b-b50a-1c07b88da9a7" width="500" />
 
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/31aad4d4-a04b-451c-8b9a-c571d89fdf3d)
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/31aad4d4-a04b-451c-8b9a-c571d89fdf3d" width="500" />
 
 ***
 
@@ -84,6 +85,68 @@ form#hcd:target{
 ```
 
 ### After
+
+```HTML
+<fieldset id="wafs">
+</fieldset>
+
+<fieldset id="cssttr">
+</fieldset>
+
+<fieldset id="pwa">
+</fieldset>
+
+<fieldset id="bt">
+</fieldset>
+
+<fieldset id="rtw">
+</fieldset>
+
+<fieldset id="hcd">
+</fieldset>
 ```
 
+```CSS
+#personal:invalid a{
+    background-color: grey;
+    pointer-events: none;
+    opacity: 30%;
+}
+
+fieldset:first-of-type{
+    margin-top: 5em;
+}
+
+fieldset{
+    margin: 5em;
+    border: none;
+    display: none;
+}
+
+fieldset#personal:target {
+    display: block;
+}
+
+fieldset#wafs:target{
+    display: block;
+}
+
+fieldset#cssttr:target{
+    display: block;
+}
+
+fieldset#pwa:target{
+    display: block;
+}
+fieldset#bt:target{
+    display: block;
+}
+
+fieldset#rtw:target{
+    display: block;
+}
+
+fieldset#hcd:target{
+    display: block;
+}
 ```
