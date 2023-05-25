@@ -29,6 +29,9 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ***
 
+### Notes
+* If the inputs are autofilled, then it changes the background-color of the inputfields.
+
 ### Checklist
 - [X] Does the form validation work?
 - [X] Do the buttons work?
@@ -84,9 +87,17 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ### iOS light mode
 
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/af5a0ed0-5c6f-4dc0-b4cc-489cc47a87a8" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/dec5e70c-0e62-4666-89c0-7ce471525136" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/4b508033-a406-49d2-96c6-f235124a7934" width="260" />
+
 ***
 
 ### iOS dark mode
+
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/be80c2cf-9dbf-4333-9678-843ace9cdb7c" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/66d8eb4d-9c4b-4d64-bc66-08c163ee3e97" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f1128e48-dcaa-447f-b244-99d3ef210e1b" width="260" />
 
 ***
 
@@ -99,6 +110,7 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ### Notes
 * Buttons are not always on the right place
+* If the inputs are autofilled, then it changes the background-color of the inputfields.
 
 ***
 
