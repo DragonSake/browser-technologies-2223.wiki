@@ -7,6 +7,8 @@
 
 ## Grades that the user gives to subjects must be larger
 
+The grades that the user gives to the subjects were too small to read so I made it bigger by adding .5em to the font-size.
+
 ### Before
 ```CSS
 input[type=number]{
@@ -33,6 +35,8 @@ input[type=number]{
 ***
 
 ## Each page of the form must be in a fieldset instead of a form
+
+My survey contains multiple forms which is not my intention. I want to make one form that contains multiple fieldsets.
 
 ### Before
 ```HTML
