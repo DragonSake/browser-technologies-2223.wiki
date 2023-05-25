@@ -167,12 +167,26 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 ## Mobile button fix
 
 ```CSS
+div{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+div ul{
+    display: grid;
+}
+
+div ul li{
+    margin: 3em auto;
+}
+
 div a{
     margin: 0 auto 1em auto;
 }
 ```
 
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cf39fcb1-8b84-46f1-a0bc-0869b1eeb4bf" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ec482aa9-9460-4ca7-b043-e6c35cddad97" width="260" />
 
 ***
 
