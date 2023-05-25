@@ -104,15 +104,11 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/9cfec596-3934-4514-8133-6f40fb95a9a2" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f72fd876-af2a-4e5b-8151-7ee53eb186c7" width="260" />
 
-***
-
 ### Huawei P30 Lite dark mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f2135a72-beee-42a4-a66c-7551e699c96c" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/53b5367e-6c5f-4ee8-bed9-aaa1335b6760" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/04cc5410-e3b7-4813-a3ab-a64c5b968137" width="260" />
-
-***
 
 ### Checklist
 - [X] Does the form validation work?
@@ -121,9 +117,21 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ***
 
+### OnePlus 9 Pro (Chrome Browser) dark mode
+
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cad57051-88b1-4565-af64-01499132022b" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ca44254d-0500-4e2a-b6f2-cb727a2937e3" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/a671b744-7aff-40cf-9d05-b2f4d6d02050" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/497bb98f-857a-4891-972a-9b475ae1c2a2" width="260" />
+
 ### Notes
 * Can't click on the labels
 * Buttons are not always on the right place
+
+### Checklist
+- [X] Does the form validation work?
+- [X] Do the buttons work?
+- [X] Is there a light and dark mode?
 
 ***
 
