@@ -112,9 +112,9 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ### Huawei P30 Lite dark mode
 
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ac977950-9768-46c1-afbc-2a78218e9b99" width="260" />
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ac977950-9768-46c1-afbc-2a78218e9b99" width="260" />
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ac977950-9768-46c1-afbc-2a78218e9b99" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f2135a72-beee-42a4-a66c-7551e699c96c" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/53b5367e-6c5f-4ee8-bed9-aaa1335b6760" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/04cc5410-e3b7-4813-a3ab-a64c5b968137" width="260" />
 
 ***
 
