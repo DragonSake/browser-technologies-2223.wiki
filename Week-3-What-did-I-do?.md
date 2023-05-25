@@ -138,6 +138,18 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ***
 
+## Mobile button fix
+
+```CSS
+div a{
+    margin: 0 auto 1em auto;
+}
+```
+
+![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cf39fcb1-8b84-46f1-a0bc-0869b1eeb4bf)
+
+***
+
 ## CSS disabled
 
 If the CSS is disabled, you'll see the whole form on one page instead of parts of the form.
