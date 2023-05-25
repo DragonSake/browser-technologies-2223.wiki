@@ -38,6 +38,20 @@ input[type=number]{
 <form id="wafs">
 </form>
 
+<form id="cssttr">
+</form>
+
+<form id="pwa">
+</form>
+
+<form id="bt">
+</form>
+
+<form id="rtw">
+</form>
+
+<form id="hcd">
+</form>
 ```
 
 ### After
