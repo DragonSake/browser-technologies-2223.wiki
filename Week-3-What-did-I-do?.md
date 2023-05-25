@@ -18,9 +18,39 @@
 
 ***
 
+### Mozilla Firefox light mode
 
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/72af5fd9-8f3e-4517-95b8-c70a80b9b640" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/c62229e4-c682-4109-87f6-973b1e8ec6e9" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/262be0ed-a7f1-49db-881a-80b310c979a8" width="260" />
 
+***
 
+### Mozilla Firefox dark mode
+
+***
+
+### Safari light mode
+
+***
+
+### Safari dark mode
+
+***
+
+### iOS light mode
+
+***
+
+### iOS dark mode
+
+***
+
+### Android light mode
+
+***
+
+### Android dark mode
 
 ***
 
