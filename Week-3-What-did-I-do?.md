@@ -10,6 +10,7 @@ Lightmode
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/1e064103-b0ef-4c98-838f-98595d99b218" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/a0cb434e-18c4-443c-bb71-89ca1bac8523" width="260" />
 
+***
 
 Dark  mode  
 
