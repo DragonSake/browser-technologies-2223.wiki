@@ -164,7 +164,7 @@ div a{
 }
 ```
 
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cf39fcb1-8b84-46f1-a0bc-0869b1eeb4bf)
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cf39fcb1-8b84-46f1-a0bc-0869b1eeb4bf" width="260" />
 
 ***
 
