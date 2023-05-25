@@ -28,6 +28,10 @@
 
 ### Mozilla Firefox dark mode
 
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f85fb099-2211-4405-84b7-bc5338d9bd2c" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/6b0d1dea-c99e-4647-ae2c-45c8f99ac455" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/42cb3a76-bdc7-4628-93e3-7652a7efdb08" width="260" />
+
 ***
 
 ### Safari light mode
