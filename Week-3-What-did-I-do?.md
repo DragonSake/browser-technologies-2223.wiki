@@ -76,7 +76,7 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 ### UC Browser light mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2a8c5223-8fe2-4fd2-80ba-c1bd77d0ea45" width="260" />
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/44e378eb-8d2b-45b3-91fd-e2d51d97ea6f" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/b84faba1-53af-4fbe-b18f-0487bf1204a5" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/353843fa-488a-4e44-a5b7-62f2b0072c6e" width="260" />
 
 ### Notes
