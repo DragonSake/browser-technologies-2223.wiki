@@ -56,9 +56,16 @@
 
 ***
 
-## No CSS
+## CSS disabled
 
 ![screencapture-127-0-0-1-5500-2023-05-25-16_18_53](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/133ed729-31bb-407d-b642-42e5335ddb68)
+
+***
+
+## Javascript disabled
+
+If the Javascript is enabled, every answer you filled in will be saved in the local storage.
+If the Javascript is disabled, then the form won't be saved. Everything you filled in will be deleted when you close the tabblad and then you can't continue to fill in the form where you left off.
 
 ***
 
