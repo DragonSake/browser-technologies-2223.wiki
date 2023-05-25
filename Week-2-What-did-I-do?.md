@@ -239,6 +239,8 @@ if (window.localStorage) {
 }
 ```
 
+***
+
 ### Steps
 
 Right now I have the steps in text, because I wanted to let students who fill in the form know how many steps there are.
