@@ -110,6 +110,9 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/53b5367e-6c5f-4ee8-bed9-aaa1335b6760" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/04cc5410-e3b7-4813-a3ab-a64c5b968137" width="260" />
 
+### Notes
+* Buttons are not always on the right place
+
 ### Checklist
 - [X] Does the form validation work?
 - [X] Do the buttons work?
