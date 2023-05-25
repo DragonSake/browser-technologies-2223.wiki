@@ -34,7 +34,9 @@ input[type=number]{
 ## Each page of the form must be in a fieldset instead of a form
 
 ### Before
-```
+```HTML
+<form id="wafs">
+</form>
 
 ```
 
