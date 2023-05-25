@@ -95,7 +95,7 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 - [X] Do the buttons work?
 - [X] Does it still work without CSS?
 - [X] Does it still work without Javascript?
-- [] Is there a light and dark mode?
+- [ ] Is there a light and dark mode?
 
 ***
 
