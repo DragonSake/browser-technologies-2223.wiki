@@ -2,9 +2,7 @@
 
 ## Testing
 
-### Chrome
-
-Lightmode
+### Chrome light mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ecfaf680-472e-4b74-901a-ca707f6fd0be" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/1e064103-b0ef-4c98-838f-98595d99b218" width="260" />
@@ -12,7 +10,7 @@ Lightmode
 
 ***
 
-Dark  mode  
+### Chrome dark mode  
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d2e9905a-71f6-452a-8c2b-7645acf444ad" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d2a9e486-88d7-40fe-994a-841095e4af44" width="260" /> 
