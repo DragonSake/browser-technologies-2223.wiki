@@ -238,3 +238,19 @@ if (window.localStorage) {
 	})
 }
 ```
+
+### Steps
+
+Right now I have the steps in text, because I wanted to let students who fill in the form know how many steps there are.
+
+![screencapture-127-0-0-1-5500-2023-05-25-15_49_25](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/e1ad0ba6-2777-4dc6-9a14-64a5d4ea5f83)
+
+What I'm going to do if I have more time left
+
+![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/a31489c3-f49c-4581-b93c-708d64ed2e67)
+
+![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/fd444ee4-ad36-42b0-b94f-5833b5207814)
+
+![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/79f72ac1-0e12-43f3-a186-cd3e65bada5e)
+
+
