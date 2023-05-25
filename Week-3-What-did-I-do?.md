@@ -2,6 +2,15 @@
 
 ## Browser testing
 
+I'm going to test the survey on different browsers and mobiles. The browsers I'm going to test are: Google Chrome, Mozilla Firefox, Safari and UC Browser. The mobiles I'm going to test on are iPhone, Huawei P30 lite and OnePlus 9 Pro (Chrome Browser).
+
+### What do I want to test?
+* Does the form validation work?
+* Do the buttons work?
+* Does it still work without CSS?
+* Does it still work without Javascript?
+* Is there a light and dark mode?
+
 ### Chrome light mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/ecfaf680-472e-4b74-901a-ca707f6fd0be" width="260" />
@@ -15,6 +24,15 @@
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d2e9905a-71f6-452a-8c2b-7645acf444ad" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d2a9e486-88d7-40fe-994a-841095e4af44" width="260" /> 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/8b5d7ec0-9c20-4a27-bc3b-f6881def4b00" width="260" /> 
+
+***
+
+### Checklist
+- [X] Does the form validation work?
+- [X] Do the buttons work?
+- [X] Does it still work without CSS?
+- [X] Does it still work without Javascript?
+- [X] Is there a light and dark mode?
 
 ***
 
@@ -34,11 +52,29 @@
 
 ***
 
+### Checklist
+- [X] Does the form validation work?
+- [X] Do the buttons work?
+- [X] Does it still work without CSS?
+- [X] Does it still work without Javascript?
+- [X] Is there a light and dark mode?
+
+***
+
 ### Safari light mode
 
 ***
 
 ### Safari dark mode
+
+***
+
+### Checklist
+- [X] Does the form validation work?
+- [X] Do the buttons work?
+- [X] Does it still work without CSS?
+- [X] Does it still work without Javascript?
+- [X] Is there a light and dark mode?
 
 ***
 
@@ -52,11 +88,36 @@
 
 ***
 
+### Checklist
+- [X] Does the form validation work?
+- [X] Do the buttons work?
+- [X] Is there a light and dark mode?
+
+***
+
+### Notes
+* Buttons are not always on the right place
+
+***
+
 ### Android light mode
 
 ***
 
 ### Android dark mode
+
+***
+
+### Checklist
+- [X] Does the form validation work?
+- [X] Do the buttons work?
+- [X] Is there a light and dark mode?
+
+***
+
+### Notes
+* Can't click on the labels
+* Buttons are not always on the right place
 
 ***
 
