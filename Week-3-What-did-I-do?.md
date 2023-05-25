@@ -1,6 +1,6 @@
 # Wednesday 5 April 2023
 
-## Testing
+## Browser testing
 
 ### Chrome light mode
 
@@ -38,6 +38,8 @@
 
 ***
 
+## Mobile testing
+
 ### iOS light mode
 
 ***
@@ -51,6 +53,12 @@
 ***
 
 ### Android dark mode
+
+***
+
+## No CSS
+
+![screencapture-127-0-0-1-5500-2023-05-25-16_18_53](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/133ed729-31bb-407d-b642-42e5335ddb68)
 
 ***
 
