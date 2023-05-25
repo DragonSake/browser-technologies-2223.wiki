@@ -54,6 +54,35 @@ input[type=number]{
 </form>
 ```
 
+```CSS
+form#personal:target {
+    display: block;
+}
+
+form#wafs:target{
+    display: block;
+}
+
+form#cssttr:target{
+    display: block;
+}
+
+form#pwa:target{
+    display: block;
+}
+form#bt:target{
+    display: block;
+}
+
+form#rtw:target{
+    display: block;
+}
+
+form#hcd:target{
+    display: block;
+}
+```
+
 ### After
 ```
 
