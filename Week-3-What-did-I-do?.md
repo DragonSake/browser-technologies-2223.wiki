@@ -19,15 +19,11 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/1e064103-b0ef-4c98-838f-98595d99b218" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/a0cb434e-18c4-443c-bb71-89ca1bac8523" width="260" />
 
-***
-
 ### Chrome dark mode  
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d2e9905a-71f6-452a-8c2b-7645acf444ad" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d2a9e486-88d7-40fe-994a-841095e4af44" width="260" /> 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/8b5d7ec0-9c20-4a27-bc3b-f6881def4b00" width="260" /> 
-
-***
 
 ### Notes
 * If the inputs are autofilled, then it changes the background-color of the inputfields.
@@ -47,15 +43,11 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/c62229e4-c682-4109-87f6-973b1e8ec6e9" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/262be0ed-a7f1-49db-881a-80b310c979a8" width="260" />
 
-***
-
 ### Mozilla Firefox dark mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f85fb099-2211-4405-84b7-bc5338d9bd2c" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/6b0d1dea-c99e-4647-ae2c-45c8f99ac455" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/42cb3a76-bdc7-4628-93e3-7652a7efdb08" width="260" />
-
-***
 
 ### Checklist
 - [X] Does the form validation work?
@@ -68,11 +60,9 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 
 ### Safari light mode
 
-***
 
 ### Safari dark mode
 
-***
 
 ### Checklist
 - [X] Does the form validation work?
@@ -91,26 +81,20 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/dec5e70c-0e62-4666-89c0-7ce471525136" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/4b508033-a406-49d2-96c6-f235124a7934" width="260" />
 
-***
-
 ### iOS dark mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/be80c2cf-9dbf-4333-9678-843ace9cdb7c" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/66d8eb4d-9c4b-4d64-bc66-08c163ee3e97" width="260" />
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/f1128e48-dcaa-447f-b244-99d3ef210e1b" width="260" />
 
-***
+### Notes
+* Buttons are not always on the right place
+* If the inputs are autofilled, then it changes the background-color of the inputfields.
 
 ### Checklist
 - [X] Does the form validation work?
 - [X] Do the buttons work?
 - [X] Is there a light and dark mode?
-
-***
-
-### Notes
-* Buttons are not always on the right place
-* If the inputs are autofilled, then it changes the background-color of the inputfields.
 
 ***
 
