@@ -61,28 +61,16 @@ I'm going to test the survey on different browsers and mobiles. The browsers I'm
 ### Safari light mode
 
 <img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2232e06a-c059-4109-a32f-0eb31521027a" width="260" />
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2232e06a-c059-4109-a32f-0eb31521027a" width="260" />'
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2232e06a-c059-4109-a32f-0eb31521027a" width="260" />
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2232e06a-c059-4109-a32f-0eb31521027a" width="260" />
-
-![image]()
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cc31a5eb-3905-4b24-856f-3cb3115259df)
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d716d8d8-7388-48ea-8669-c312645eeba5)
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/6d7e91a4-b71a-4484-b7cc-2c48b8dda0d0)
-
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/cc31a5eb-3905-4b24-856f-3cb3115259df" width="260" />'
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/d716d8d8-7388-48ea-8669-c312645eeba5" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/6d7e91a4-b71a-4484-b7cc-2c48b8dda0d0" width="260" />
 
 ### Safari dark mode
 
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2232e06a-c059-4109-a32f-0eb31521027a" width="260" />
-<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2232e06a-c059-4109-a32f-0eb31521027a" width="260" />
-
-
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2d54d081-853e-420a-8a0c-8a7367f75555)
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/0cc469b5-9b07-4fc0-bd3d-0f498313ad9c)
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/6cb7c9ac-38e1-47b5-9255-31005189cf0d)
-![image](https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2f5c59e2-58cc-4dbd-8f4a-b0b7f906ffb0)
-
-
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2d54d081-853e-420a-8a0c-8a7367f75555" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/0cc469b5-9b07-4fc0-bd3d-0f498313ad9c" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/6cb7c9ac-38e1-47b5-9255-31005189cf0d" width="260" />
+<img src="https://github.com/DragonSake/browser-technologies-2223/assets/40611000/2f5c59e2-58cc-4dbd-8f4a-b0b7f906ffb0" width="260" />
 
 ### Checklist
 - [X] Does the form validation work?
